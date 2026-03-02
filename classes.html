@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes - IRON FORGE GYM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="classes.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-logo-wrapper">
+            <div class="preloader-logo">IRON FORGE<span class="highlight">GYM</span></div>
+            <div class="preloader-tagline">ELITE FITNESS</div>
+        </div>
+    </div>
+
+    <div id="navbar-container"></div>
+
+    <section class="page-header">
+        <div class="header-overlay"></div>
+        <div class="header-content">
+            <span class="section-tag">TRAIN WITH US</span>
+            <h1>OUR <span class="highlight">CLASSES</span></h1>
+        </div>
+    </section>
+
+    <section class="classes" id="classes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">OUR PROGRAMS</span>
+                <h2>TRAIN LIKE A <span class="highlight">PRO</span></h2>
+            </div>
+            <div class="classes-grid">
+                <div class="class-card">
+                    <div class="class-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="class-content">
+                        <h3>HIIT Training</h3>
+                        <p>High-intensity intervals for maximum calorie burn</p>
+                        <span class="class-time">MON/WED/FRI - 6AM</span>
+                    </div>
+                </div>
+                <div class="class-card">
+                    <div class="class-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%), url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="class-content">
+                        <h3>Powerlifting</h3>
+                        <p>Build raw strength with expert coaching</p>
+                        <span class="class-time">TUE/THU - 7PM</span>
+                    </div>
+                </div>
+                <div class="class-card">
+                    <div class="class-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%), url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="class-content">
+                        <h3>Personal Training</h3>
+                        <p>One-on-one sessions tailored to you</p>
+                        <span class="class-time">DAILY - BOOK NOW</span>
+                    </div>
+                </div>
+                <div class="class-card">
+                    <div class="class-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%), url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="class-content">
+                        <h3>Group Fitness</h3>
+                        <p>Energetic group classes for all levels</p>
+                        <span class="class-time">DAILY - MULTIPLE</span>
+                    </div>
+                </div>
+                <div class="class-card">
+                    <div class="class-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%), url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="class-content">
+                        <h3>Yoga Flow</h3>
+                        <p>Find balance with our yoga sessions</p>
+                        <span class="class-time">DAILY - 8AM</span>
+                    </div>
+                </div>
+                <div class="class-card">
+                    <div class="class-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%), url('https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=600&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="class-content">
+                        <h3>Boxing</h3>
+                        <p>Learn proper boxing techniques</p>
+                        <span class="class-time">MON-FRI - 6PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>IRON FORGE<span class="highlight">GYM</span></h2>
+                    <p>Forging legends since 2015. Join the elite fitness community.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="classes.html">Classes</a>
+                    <a href="membership.html">Membership</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-hours">
+                    <h3>Hours</h3>
+                    <p>Monday - Friday: 24 Hours</p>
+                    <p>Saturday: 6am - 10pm</p>
+                    <p>Sunday: 6am - 8pm</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Iron Forge Gym. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="navbar.js"></script>
+    <script src="animation.js"></script>
+</body>
+</html>
